@@ -538,3 +538,6 @@ a.btn.block { text-align: center; }
 .seo-static img { max-width: 260px; height: auto; border-radius: var(--radius); }
 .seo-static h1 { font-family: var(--heading); color: var(--text); }
 .seo-static ul { columns: 2 220px; padding-left: 1.2rem; }
+
+/* Variantes agotadas */
+.opts button.out { opacity: .45; text-decoration: line-through; }
